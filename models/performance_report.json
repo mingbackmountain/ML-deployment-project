@@ -1,0 +1,46 @@
+{
+  "accuracy": 1.0,
+  "roc_auc": 1.0,
+  "classification_report": {
+    "Approved": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "Denied": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 13.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 13.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      10,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "class_labels": [
+    "Approved",
+    "Denied"
+  ],
+  "n_test_samples": 13
+}

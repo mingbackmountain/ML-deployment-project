@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loan Approval Predictor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Loan Approval Predictor</h1>
+      <p class="subtitle">Enter your details to check loan eligibility</p>
+    </header>
+
+    <form id="loanForm" class="form-card">
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="18" max="100" value="35" required>
+        </div>
+
+        <div class="form-group">
+          <label for="gender">Gender</label>
+          <select id="gender" name="gender" required>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+          </select>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="occupation">Occupation</label>
+          <select id="occupation" name="occupation" required>
+            <option value="Engineer">Engineer</option>
+            <option value="Teacher">Teacher</option>
+            <option value="Accountant">Accountant</option>
+            <option value="Manager">Manager</option>
+            <option value="Doctor">Doctor</option>
+            <option value="Nurse">Nurse</option>
+            <option value="Lawyer">Lawyer</option>
+            <option value="IT">IT</option>
+            <option value="Consultant">Consultant</option>
+            <option value="Analyst">Analyst</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Architect">Architect</option>
+            <option value="Pharmacist">Pharmacist</option>
+            <option value="Researcher">Researcher</option>
+            <option value="Professor">Professor</option>
+            <option value="Pilot">Pilot</option>
+            <option value="Banker">Banker</option>
+            <option value="Chef">Chef</option>
+            <option value="HR">HR</option>
+            <option value="Realtor">Realtor</option>
+            <option value="Programmer">Programmer</option>
+            <option value="Dentist">Dentist</option>
+            <option value="Psychologist">Psychologist</option>
+            <option value="Editor">Editor</option>
+            <option value="Veterinarian">Veterinarian</option>
+            <option value="Sales">Sales</option>
+            <option value="Electrician">Electrician</option>
+            <option value="Artist">Artist</option>
+            <option value="Designer">Designer</option>
+            <option value="Writer">Writer</option>
+            <option value="Photographer">Photographer</option>
+            <option value="Musician">Musician</option>
+            <option value="Receptionist">Receptionist</option>
+            <option value="Server">Server</option>
+            <option value="Software">Software</option>
+            <option value="Salesman">Salesman</option>
+            <option value="Stylist">Stylist</option>
+            <option value="Student">Student</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="education_level">Education Level</label>
+          <select id="education_level" name="education_level" required>
+            <option value="High School">High School</option>
+            <option value="Associate's">Associate's</option>
+            <option value="Bachelor's" selected>Bachelor's</option>
+            <option value="Master's">Master's</option>
+            <option value="Doctoral">Doctoral</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="marital_status">Marital Status</label>
+          <select id="marital_status" name="marital_status" required>
+            <option value="Single">Single</option>
+            <option value="Married" selected>Married</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="income">Annual Income ($)</label>
+          <input type="number" id="income" name="income" min="0" step="1000" value="75000" required>
+        </div>
+
+        <div class="form-group">
+          <label for="credit_score">Credit Score</label>
+          <input type="number" id="credit_score" name="credit_score" min="300" max="850" value="700" required>
+        </div>
+      </div>
+
+      <button type="submit" id="submitBtn" class="submit-btn">Check Eligibility</button>
+    </form>
+
+    <div id="result" class="result-card hidden">
+      <h2>Prediction Result</h2>
+      <div id="resultContent"></div>
+    </div>
+
+    <div id="error" class="error-card hidden"></div>
+
+    <footer>
+      <p>API Base URL: <code id="apiUrl">http://localhost:8000</code></p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

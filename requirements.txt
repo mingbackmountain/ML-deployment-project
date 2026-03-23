@@ -1,0 +1,13 @@
+# Core (model training, backend, inference)
+pandas>=1.5.0
+numpy>=1.23.0
+scikit-learn>=1.7.0  # Pin to match model training version for pickle compatibility
+
+# Backend API
+fastapi>=0.100.0
+uvicorn>=0.22.0
+
+# EDA (Jupyter notebook)
+jupyter>=1.0.0
+matplotlib>=3.6.0
+seaborn>=0.12.0

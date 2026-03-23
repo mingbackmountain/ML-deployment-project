@@ -1,0 +1,18 @@
+{
+  "num_features": [
+    "age",
+    "income",
+    "credit_score"
+  ],
+  "cat_features": [
+    "gender",
+    "occupation",
+    "education_level",
+    "marital_status"
+  ],
+  "target": "loan_status",
+  "target_classes": [
+    "Approved",
+    "Denied"
+  ]
+}
